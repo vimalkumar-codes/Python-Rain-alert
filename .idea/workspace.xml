@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fbd0f30c-29f6-4e86-bf5a-5ad8efd4cc32" name="Changes" comment="Using API Keys to Authenticate and Get the Weather from OpenWeatherMap">
+    <list default="true" id="fbd0f30c-29f6-4e86-bf5a-5ad8efd4cc32" name="Changes" comment="Check if it Will Rain in the Next 12 Hours">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
@@ -33,11 +33,12 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "dart.analysis.tool.window.visible": "false",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "junie.onboarding.icon.badge.shown": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
@@ -78,15 +79,35 @@
       <option name="project" value="LOCAL" />
       <updated>1778696191262</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Check if it Will Rain in the Next 12 Hours">
+      <option name="closed" value="true" />
+      <created>1778698568379</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1778698568379</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial commit" />
     <MESSAGE value="Using API Keys to Authenticate and Get the Weather from OpenWeatherMap" />
-    <option name="LAST_COMMIT_MESSAGE" value="Using API Keys to Authenticate and Get the Weather from OpenWeatherMap" />
+    <MESSAGE value="Check if it Will Rain in the Next 12 Hours" />
+    <option name="LAST_COMMIT_MESSAGE" value="Check if it Will Rain in the Next 12 Hours" />
   </component>
 </project>

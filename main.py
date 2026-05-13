@@ -1,11 +1,15 @@
 import requests
+from twilio.rest import Client
+
+account_sid = ""
+auth_token = ""
 
 OWM_Endpoint = "https://api.openweathermap.org/data/2.5/forecast"
 api_key = ""
 
 weather_params = {
-    "lat": 27.8833,
-    "lon": 79.9167,
+    "lat": 44.34,
+    "lon": 10.99,
     "appid": api_key,
     "cnt": 4
 }
@@ -21,4 +25,10 @@ for hour_data in weather_data["list"]:
     if int(condition_code) < 700:
         will_rain = True
 if will_rain:
-    print("Bring an Umbrella!")
+    client = Client(account_sid, auth_token)
+    message = client.messages.create(
+        messaging_service_sid='MG05e326e91f687699b982a51c7a484ce2',
+        body="It's going to rain today. Remember to bring an umbrella!",
+        to='+919696295697'
+    )
+    print(message.status)
