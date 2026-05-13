@@ -1,11 +1,15 @@
 import requests
 from twilio.rest import Client
+from dotenv import load_dotenv
+import os
 
-account_sid = ""
-auth_token = ""
+load_dotenv()
 
-OWM_Endpoint = "https://api.openweathermap.org/data/2.5/forecast"
-api_key = ""
+account_sid = os.getenv("ACCOUNT_SID")
+auth_token = os.getenv("AUTH_TOKEN")
+
+OWM_Endpoint = os.getenv("OWM_Endpoint")
+api_key = os.getenv("API_KEY")
 
 weather_params = {
     "lat": 44.34,

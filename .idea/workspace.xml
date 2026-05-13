@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fbd0f30c-29f6-4e86-bf5a-5ad8efd4cc32" name="Changes" comment="Check if it Will Rain in the Next 12 Hours">
+    <list default="true" id="fbd0f30c-29f6-4e86-bf5a-5ad8efd4cc32" name="Changes" comment="Sending SMS via twilio">
+      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
@@ -30,6 +32,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -87,7 +90,15 @@
       <option name="project" value="LOCAL" />
       <updated>1778698568379</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Sending SMS via twilio">
+      <option name="closed" value="true" />
+      <created>1778702327605</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1778702327605</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -108,6 +119,7 @@
     <MESSAGE value="Initial commit" />
     <MESSAGE value="Using API Keys to Authenticate and Get the Weather from OpenWeatherMap" />
     <MESSAGE value="Check if it Will Rain in the Next 12 Hours" />
-    <option name="LAST_COMMIT_MESSAGE" value="Check if it Will Rain in the Next 12 Hours" />
+    <MESSAGE value="Sending SMS via twilio" />
+    <option name="LAST_COMMIT_MESSAGE" value="Sending SMS via twilio" />
   </component>
 </project>
